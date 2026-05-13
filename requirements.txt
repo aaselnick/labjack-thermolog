@@ -1,0 +1,9 @@
+# ThermoLog Requirements
+# Install with: pip install -r requirements.txt
+
+PyQt5>=5.15
+pyqtgraph>=0.13       # fast live plotting (optional but recommended)
+matplotlib>=3.5       # fallback plotter
+pandas>=1.5           # data manipulation
+openpyxl>=3.0         # Excel export
+LabJackPython>=2.0    # LabJack U3 driver (install separately if needed)
